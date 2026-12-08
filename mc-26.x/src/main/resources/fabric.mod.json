@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "quackfps",
+  "version": "1.0.0",
+  "name": "QuackFPS",
+  "description": "Zeigt die FPS oben links an. Alle Mods: duckspace.ninja",
+  "authors": [
+    "Phil"
+  ],
+  "contact": {
+    "homepage": "https://duckspace.ninja"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ninja.duckspace.quackfps.QuackFpsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/quackfps/icon.png"
+}
